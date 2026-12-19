@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="M. Zain Asif — Full-Stack Web Developer and AI/ML Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#1E293B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="45%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#0891B2" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1192" height="312" rx="22"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+
+      .orb-a {
+        animation: driftA 11s ease-in-out infinite alternate;
+      }
+      .orb-b {
+        animation: driftB 13s ease-in-out infinite alternate;
+      }
+      .orb-c {
+        animation: driftC 9s ease-in-out infinite alternate;
+      }
+      .pulse-dot {
+        animation: pulseDot 2.2s ease-in-out infinite;
+        transform-origin: 90px 58px;
+      }
+      .cursor-blink {
+        animation: blink 1.1s steps(1, end) infinite;
+      }
+      .sweep {
+        animation: sweepBeam 8s linear infinite;
+      }
+      .ring-spin {
+        animation: slowPulse 6s ease-in-out infinite;
+      }
+      .float-glyph {
+        animation: floatY 5.5s ease-in-out infinite alternate;
+      }
+      .float-glyph-2 {
+        animation: floatY 6.8s ease-in-out infinite alternate-reverse;
+      }
+
+      @keyframes driftA {
+        0% { transform: translate(0px, 0px); }
+        100% { transform: translate(65px, 28px); }
+      }
+      @keyframes driftB {
+        0% { transform: translate(0px, 0px); }
+        100% { transform: translate(-70px, -25px); }
+      }
+      @keyframes driftC {
+        0% { transform: translate(0px, 0px); opacity: 0.7; }
+        100% { transform: translate(25px, -30px); opacity: 1; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes sweepBeam {
+        0% { transform: translateX(-450px); }
+        100% { transform: translateX(1550px); }
+      }
+      @keyframes slowPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.9; }
+      }
+      @keyframes floatY {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-9px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base obsidian canvas -->
+    <rect x="4" y="4" width="1192" height="312" rx="22" fill="url(#bg)"/>
+    <rect x="4" y="4" width="1192" height="312" fill="url(#grid)"/>
+
+    <!-- Ambient drifting aurora orbs -->
+    <circle class="orb-a" cx="210" cy="85" r="240" fill="url(#orbViolet)"/>
+    <circle class="orb-b" cx="1010" cy="240" r="260" fill="url(#orbCyan)"/>
+    <circle class="orb-c" cx="630" cy="290" r="200" fill="url(#orbEmerald)"/>
+
+    <!-- Subtle moving sheen beam -->
+    <polygon class="sweep" points="0,0 180,0 40,320 -140,320" fill="url(#shimmer)"/>
+
+    <!-- Minimal geometric orbital arcs (right side HUD visual) -->
+    <g class="ring-spin" opacity="0.65">
+      <circle cx="1030" cy="158" r="96" fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 8"/>
+      <circle cx="1030" cy="158" r="68" fill="none" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="1030" cy="158" r="38" fill="none" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 5"/>
+      <line x1="920" y1="158" x2="1140" y2="158" stroke="#64748B" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1030" y1="48" x2="1030" y2="268" stroke="#64748B" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="1030" cy="90" r="3.5" fill="#22D3EE"/>
+      <circle cx="1098" cy="158" r="3" fill="#8B5CF6"/>
+      <circle cx="984" cy="206" r="2.5" fill="#34D399"/>
+    </g>
+
+    <!-- Floating minimal code glyph inside right HUD -->
+    <text class="mono float-glyph" x="1030" y="166" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.82" font-size="24" font-weight="700" letter-spacing="1">&lt;/&gt;</text>
+    <text class="mono float-glyph-2" x="945" y="92" fill="#A78BFA" fill-opacity="0.45" font-size="13" letter-spacing="1">01 // AI</text>
+    <text class="mono float-glyph" x="1072" y="252" fill="#67E8F9" fill-opacity="0.45" font-size="13" letter-spacing="1">{ FULL-STACK }</text>
+
+    <!-- Top left status pill -->
+    <g>
+      <rect x="68" y="42" width="222" height="32" rx="16" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1"/>
+      <circle class="pulse-dot" cx="90" cy="58" r="4.5" fill="#34D399"/>
+      <text class="mono" x="106" y="62.5" fill="#CBD5E1" font-size="11.5" font-weight="600" letter-spacing="1.4">AVAILABLE TO COLLAB</text>
+    </g>
+
+    <!-- Top right handle chip -->
+    <text class="mono" x="1132" y="62" text-anchor="end" fill="#64748B" font-size="12" letter-spacing="1.2">@zainjutt78oi</text>
+
+    <!-- Hero Title -->
+    <text class="sans" x="68" y="148" fill="url(#titleGrad)" font-size="64" font-weight="800" letter-spacing="-1.5">M. Zain Asif</text>
+
+    <!-- Terminal subtitle with inline blinking cursor -->
+    <text class="mono" x="70" y="192" fill="#94A3B8" font-size="19" font-weight="500">
+      <tspan fill="#22D3EE">&gt;</tspan>
+      <tspan fill="#E2E8F0"> Full-Stack Web Developer</tspan>
+      <tspan fill="#64748B">  •  </tspan>
+      <tspan fill="#C4B5FD">AI / ML Builder</tspan>
+      <tspan class="cursor-blink" fill="#22D3EE"> ▋</tspan>
+    </text>
+
+    <!-- Thin aurora divider line -->
+    <rect x="68" y="218" width="520" height="1.5" fill="url(#accentLine)"/>
+
+    <!-- Bottom metadata tags -->
+    <g class="mono" font-size="12.5" font-weight="500" letter-spacing="0.4">
+      <text x="70" y="256" fill="#94A3B8">
+        <tspan fill="#34D399">◆</tspan> IT @ University of Gujrat
+        <tspan fill="#475569">   |   </tspan>
+        <tspan fill="#8B5CF6">◆</tspan> Gujrat, Pakistan
+        <tspan fill="#475569">   |   </tspan>
+        <tspan fill="#22D3EE">◆</tspan> Clean Code &amp; Dark UI
+      </text>
+    </g>
+
+    <!-- Corner HUD brackets -->
+    <path d="M 24 44 L 24 24 L 44 24" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M 1156 24 L 1176 24 L 1176 44" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M 24 276 L 24 296 L 44 296" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M 1156 296 L 1176 296 L 1176 276" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="4" y="4" width="1192" height="312" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

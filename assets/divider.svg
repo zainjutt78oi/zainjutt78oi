@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="1200" height="18" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .glow {
+        animation: glowPulse 3.5s ease-in-out infinite;
+      }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect class="glow" x="40" y="8" width="1120" height="2" rx="1" fill="url(#divGrad)"/>
+  <circle cx="600" cy="9" r="3.5" fill="#22D3EE" class="glow"/>
+</svg>

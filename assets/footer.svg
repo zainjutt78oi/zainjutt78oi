@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Footer — M. Zain Asif">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { animation: p 3s ease-in-out infinite; }
+      @keyframes p {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="1192" height="102" rx="16" fill="url(#fbg)" stroke="#1E293B" stroke-width="1"/>
+  <path d="M 4 30 Q 300 4 600 28 T 1196 24" fill="none" stroke="url(#waveGrad)" stroke-width="1.5" opacity="0.65" class="pulse"/>
+  <text class="mono" x="600" y="60" text-anchor="middle" fill="#CBD5E1" font-size="14" font-weight="600" letter-spacing="1.8">BUILT WITH INTENT  •  SHIPPED IN DARK MODE</text>
+  <text class="mono" x="600" y="84" text-anchor="middle" fill="#64748B" font-size="12" letter-spacing="1">github.com/zainjutt78oi  —  M. Zain Asif</text>
+</svg>
